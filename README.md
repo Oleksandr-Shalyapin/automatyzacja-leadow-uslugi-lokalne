@@ -35,23 +35,6 @@ wycen w imieniu firmy.
 W wersji produkcyjnej odpowiedzi redaguje model językowy w tonie firmy,
 a wysyłka odbywa się przez jej e-mail/SMS/komunikator (np. przez Make/n8n).
 
-## Matematyka celu: 10 tys. zł miesięcznie po 6 miesiącach
-- Model: opłata wdrożeniowa + miesięczny abonament za automatyzację i raporty.
-- Cel: **5 klientów × 2 000 zł/mies. = 10 000 zł/mies.** przychodu
-  powtarzalnego (opłaty wdrożeniowe to dodatkowy przychód po drodze).
-- Dla firmy, której jedno zlecenie jest warte 20–90 tys. zł, abonament
-  2 tys. zł zwraca się, jeśli system uratuje jedno zlecenie na kilka miesięcy.
-- Ceny są hipotezą do zwalidowania w rozmowach z właścicielami, nie danymi
-  rynkowymi.
-
-## Plan na 6 miesięcy (ponad 10 h/tydzień, budżet 5–20 tys. zł)
-- **Miesiąc 1:** 15–20 rozmów z właścicielami firm usługowych, demo na ich
-  przykładzie, 1 płatny pilot.
-- **Miesiące 2–3:** wdrożenie pilota, pomiar (czas odpowiedzi, umówione
-  wizyty), pozyskanie klientów 2–3, pierwsza opinia/referencja.
-- **Miesiące 4–6:** klienci 4–5, standaryzacja wdrożenia do 1 tygodnia,
-  podniesienie ceny dla nowych klientów po udowodnieniu efektów.
-
 ## Jak mierzyć sukces u klienta
 - Czas pierwszej odpowiedzi (cel: poniżej 5 minut, 24/7).
 - Odsetek zapytań z umówioną wizytą pomiarową.
